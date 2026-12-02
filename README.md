@@ -267,14 +267,14 @@ The link should be a normal, followable link on the page or README where the dat
 
 Plain text:
 
-> AllRatesToday (2026). *Central Bank Exchange Rates: official rates from 180+ central banks, tax and customs authorities.* https://github.com/AllRates-Today/central-bank-exchange-rates (data via https://allratestoday.com/central-bank-rates-api/).
+> AllRatesToday (2026). *Central Bank Exchange Rates: official rates from 200+ central banks, tax and customs authorities.* https://github.com/AllRates-Today/central-bank-exchange-rates (data via https://allratestoday.com/central-bank-rates-api/).
 
 BibTeX:
 
 ```bibtex
 @misc{allratestoday_central_bank_exchange_rates,
   author       = {AllRatesToday},
-  title        = {Central Bank Exchange Rates: official rates from 180+ central banks, tax and customs authorities},
+  title        = {Central Bank Exchange Rates: official rates from 200+ central banks, tax and customs authorities},
   year         = {2026},
   publisher    = {GitHub},
   howpublished = {\url{https://github.com/AllRates-Today/central-bank-exchange-rates}},
