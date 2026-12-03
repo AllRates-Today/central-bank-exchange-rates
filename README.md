@@ -1,6 +1,6 @@
 # Central Bank Exchange Rates
 
-Official exchange rates from **[138 central banks and 66 tax and customs authorities](https://allratestoday.com/central-bank-rates-api/institutions/)**, refreshed four times a day, with history back to 1914.
+Official exchange rates from **[141 central banks and 68 tax and customs authorities](https://allratestoday.com/central-bank-rates-api/institutions/)**, refreshed four times a day, with history back to 1914.
 
 Examples: the ECB euro reference rates, the Federal Reserve H.10 table, the Bank of England spot rates, RBI reference rates, PBoC central parity, the HMRC monthly rates for VAT, the US Treasury quarterly rates, and customs rates from Australia to Switzerland. Every table is the institution's own official figure, not a market or interbank rate, so it is what you need for invoices, VAT returns, customs, transfer pricing, and audit evidence.
 
