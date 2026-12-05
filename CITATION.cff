@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Central Bank Exchange Rates: official rates from 141 central banks and 68 tax and customs authorities"
+abstract: >-
+  Daily official exchange rate tables published by 141 central banks and
+  68 tax and customs authorities (ECB, Federal Reserve, Bank of England,
+  RBI, PBoC, HMRC and others), collected and normalised by AllRatesToday
+  into JSON and CSV files with the publication date of each table.
+authors:
+  - name: "AllRatesToday"
+    website: "https://allratestoday.com"
+repository-code: "https://github.com/AllRates-Today/central-bank-exchange-rates"
+url: "https://allratestoday.com/central-bank-rates-api/"
+license: CC-BY-NC-4.0
+date-released: "2026-09-02"
+keywords:
+  - exchange rates
+  - central banks
+  - official exchange rates
+  - foreign exchange
+  - tax authorities
+  - customs
+  - dataset
