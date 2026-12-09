@@ -1,22 +1,7 @@
-date,base,quote,type,value
-1991-12-02,USD,COP,reference,643.42
-1991-12-03,USD,COP,reference,639.22
-1991-12-04,USD,COP,reference,635.7
-1991-12-05,USD,COP,reference,631.51
-1991-12-06,USD,COP,reference,627.16
-1991-12-07,USD,COP,reference,638.06
-1991-12-10,USD,COP,reference,622.92
-1991-12-11,USD,COP,reference,627.46
-1991-12-12,USD,COP,reference,633.09
-1991-12-13,USD,COP,reference,632.35
-1991-12-14,USD,COP,reference,630.91
-1991-12-17,USD,COP,reference,626.23
-1991-12-18,USD,COP,reference,626.52
-1991-12-19,USD,COP,reference,633.35
-1991-12-20,USD,COP,reference,621.71
-1991-12-21,USD,COP,reference,620.62
-1991-12-24,USD,COP,reference,622.95
-1991-12-25,USD,COP,reference,622.95
-1991-12-27,USD,COP,reference,631.63
-1991-12-28,USD,COP,reference,632.37
-1991-12-31,USD,COP,reference,632.37
+notice
+"This file no longer holds rates. The Superintendencia Financiera de Colombia history moved behind a free AllRatesToday account on 2026-11-23."
+"1. Register for a free API key (one minute, no card): https://allratestoday.com/register/?utm_source=github&utm_medium=moved_notice&utm_campaign=central-bank-exchange-rates"
+"2. Today's table: https://allratestoday.com/api/v1/central-bank/sfc/latest?format=csv&api_key=YOUR_KEY"
+"3. 1991 and other past dates: https://allratestoday.com/api/v1/central-bank/sfc/history?from=1991-01-01&to=1991-12-31&format=csv&api_key=YOUR_KEY (paid plans)"
+"4. Full history as one CSV: https://huggingface.co/datasets/AllRatesToday/central-bank-exchange-rates (paste your free key into the Get access form)"
+"Docs: https://allratestoday.com/central-bank-rates-api/sfc/ - Help: support@allratestoday.com"

@@ -1,2 +1,7 @@
-date,base,quote,type,value
-1998-12-31,USD,AOA,reference,0.6965
+notice
+"This file no longer holds rates. The National Bank of Angola history moved behind a free AllRatesToday account on 2026-11-23."
+"1. Register for a free API key (one minute, no card): https://allratestoday.com/register/?utm_source=github&utm_medium=moved_notice&utm_campaign=central-bank-exchange-rates"
+"2. Today's table: https://allratestoday.com/api/v1/central-bank/bna/latest?format=csv&api_key=YOUR_KEY"
+"3. 1998 and other past dates: https://allratestoday.com/api/v1/central-bank/bna/history?from=1998-01-01&to=1998-12-31&format=csv&api_key=YOUR_KEY (paid plans)"
+"4. Full history as one CSV: https://huggingface.co/datasets/AllRatesToday/central-bank-exchange-rates (paste your free key into the Get access form)"
+"Docs: https://allratestoday.com/central-bank-rates-api/bna/ - Help: support@allratestoday.com"

@@ -1,152 +1,17 @@
 {
+ "error": "moved",
+ "code": "data_moved_to_free_account",
+ "moved_on": "2026-11-23",
+ "message": "This file no longer holds rates. The Bank of England table, and every other source, is now served to registered users only. Create a free AllRatesToday account (one minute, no card) at https://allratestoday.com/register/?utm_source=github&utm_medium=moved_notice&utm_campaign=central-bank-exchange-rates, copy the API key from your dashboard, then call https://allratestoday.com/api/v1/central-bank/boe/latest with the header 'Authorization: Bearer YOUR_KEY'. The response has the same rates list as this file used to have (base, quote, type, value), with the date in rate_date, refreshed four times a day.",
  "source": "boe",
  "name": "Bank of England",
  "country": "United Kingdom",
- "home_currency": "GBP",
- "kind": "central_bank",
- "date": "2026-09-14",
- "cadence": "daily",
- "rates": [
-  {
-   "base": "GBP",
-   "quote": "AUD",
-   "type": "reference",
-   "value": 1.8908
-  },
-  {
-   "base": "GBP",
-   "quote": "CAD",
-   "type": "reference",
-   "value": 1.8757
-  },
-  {
-   "base": "GBP",
-   "quote": "CHF",
-   "type": "reference",
-   "value": 1.1027
-  },
-  {
-   "base": "GBP",
-   "quote": "CNY",
-   "type": "reference",
-   "value": 9.0446
-  },
-  {
-   "base": "GBP",
-   "quote": "DKK",
-   "type": "reference",
-   "value": 8.732
-  },
-  {
-   "base": "GBP",
-   "quote": "EUR",
-   "type": "reference",
-   "value": 1.168
-  },
-  {
-   "base": "GBP",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 10.5697
-  },
-  {
-   "base": "GBP",
-   "quote": "ILS",
-   "type": "reference",
-   "value": 4.1142
-  },
-  {
-   "base": "GBP",
-   "quote": "INR",
-   "type": "reference",
-   "value": 128.755
-  },
-  {
-   "base": "GBP",
-   "quote": "JPY",
-   "type": "reference",
-   "value": 208.4795
-  },
-  {
-   "base": "GBP",
-   "quote": "KRW",
-   "type": "reference",
-   "value": 1816.3087
-  },
-  {
-   "base": "GBP",
-   "quote": "MYR",
-   "type": "reference",
-   "value": 5.4926
-  },
-  {
-   "base": "GBP",
-   "quote": "NOK",
-   "type": "reference",
-   "value": 12.5827
-  },
-  {
-   "base": "GBP",
-   "quote": "NZD",
-   "type": "reference",
-   "value": 2.3377
-  },
-  {
-   "base": "GBP",
-   "quote": "PLN",
-   "type": "reference",
-   "value": 5.0793
-  },
-  {
-   "base": "GBP",
-   "quote": "SAR",
-   "type": "reference",
-   "value": 5.061
-  },
-  {
-   "base": "GBP",
-   "quote": "SEK",
-   "type": "reference",
-   "value": 13.186
-  },
-  {
-   "base": "GBP",
-   "quote": "SGD",
-   "type": "reference",
-   "value": 1.7135
-  },
-  {
-   "base": "GBP",
-   "quote": "THB",
-   "type": "reference",
-   "value": 44.8128
-  },
-  {
-   "base": "GBP",
-   "quote": "TRY",
-   "type": "reference",
-   "value": 65.5212
-  },
-  {
-   "base": "GBP",
-   "quote": "TWD",
-   "type": "reference",
-   "value": 42.8373
-  },
-  {
-   "base": "GBP",
-   "quote": "USD",
-   "type": "reference",
-   "value": 1.3476
-  },
-  {
-   "base": "GBP",
-   "quote": "ZAR",
-   "type": "reference",
-   "value": 21.9657
-  }
- ],
- "official_source": "https://www.bankofengland.co.uk/boeapps/database/",
+ "register_url": "https://allratestoday.com/register/?utm_source=github&utm_medium=moved_notice&utm_campaign=central-bank-exchange-rates",
+ "api_url": "https://allratestoday.com/api/v1/central-bank/boe/latest",
+ "example": "curl -H \"Authorization: Bearer YOUR_KEY\" https://allratestoday.com/api/v1/central-bank/boe/latest",
+ "history": "Full history back to 1914, one CSV per institution: https://huggingface.co/datasets/AllRatesToday/central-bank-exchange-rates (log in to Hugging Face and paste your free AllRatesToday key into the Get access form; approved within about 5 minutes).",
+ "docs": "https://allratestoday.com/docs/?utm_source=github&utm_medium=moved_notice&utm_campaign=central-bank-exchange-rates",
  "page": "https://allratestoday.com/central-bank-rates-api/boe/",
- "license": "CC BY-NC 4.0 — non-commercial use with attribution: AllRatesToday, https://allratestoday.com"
+ "why": "We need to know who relies on the data so we can support it, tell users about source changes and outages, and keep it free.",
+ "help": "support@allratestoday.com"
 }

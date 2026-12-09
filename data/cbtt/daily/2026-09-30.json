@@ -1,128 +1,17 @@
 {
+ "error": "moved",
+ "code": "data_moved_to_free_account",
+ "moved_on": "2026-11-23",
+ "message": "This file no longer holds rates. The Central Bank of Trinidad and Tobago table, and every other source, is now served to registered users only. Create a free AllRatesToday account (one minute, no card) at https://allratestoday.com/register/?utm_source=github&utm_medium=moved_notice&utm_campaign=central-bank-exchange-rates, copy the API key from your dashboard, then call https://allratestoday.com/api/v1/central-bank/cbtt/latest with the header 'Authorization: Bearer YOUR_KEY'. The response has the same rates list as this file used to have (base, quote, type, value), with the date in rate_date, refreshed four times a day.",
  "source": "cbtt",
  "name": "Central Bank of Trinidad and Tobago",
  "country": "Trinidad and Tobago",
- "home_currency": "TTD",
- "kind": "central_bank",
- "date": "2026-09-30",
- "cadence": "daily",
- "rates": [
-  {
-   "base": "BBD",
-   "quote": "TTD",
-   "type": "buy",
-   "value": 2.7086
-  },
-  {
-   "base": "BBD",
-   "quote": "TTD",
-   "type": "sell",
-   "value": 3.6362
-  },
-  {
-   "base": "CAD",
-   "quote": "TTD",
-   "type": "buy",
-   "value": 4.7488
-  },
-  {
-   "base": "CAD",
-   "quote": "TTD",
-   "type": "sell",
-   "value": 5.1149
-  },
-  {
-   "base": "CHF",
-   "quote": "TTD",
-   "type": "sell",
-   "value": 8.7635
-  },
-  {
-   "base": "EUR",
-   "quote": "TTD",
-   "type": "buy",
-   "value": 7.7854
-  },
-  {
-   "base": "EUR",
-   "quote": "TTD",
-   "type": "sell",
-   "value": 8.6709
-  },
-  {
-   "base": "GBP",
-   "quote": "TTD",
-   "type": "buy",
-   "value": 8.9012
-  },
-  {
-   "base": "GBP",
-   "quote": "TTD",
-   "type": "sell",
-   "value": 9.7012
-  },
-  {
-   "base": "GYD",
-   "quote": "TTD",
-   "type": "buy",
-   "value": 0.0314
-  },
-  {
-   "base": "GYD",
-   "quote": "TTD",
-   "type": "sell",
-   "value": 0.0327
-  },
-  {
-   "base": "JMD",
-   "quote": "TTD",
-   "type": "buy",
-   "value": 0.041
-  },
-  {
-   "base": "JMD",
-   "quote": "TTD",
-   "type": "sell",
-   "value": 0.0428
-  },
-  {
-   "base": "JPY",
-   "quote": "TTD",
-   "type": "buy",
-   "value": 0.0426
-  },
-  {
-   "base": "JPY",
-   "quote": "TTD",
-   "type": "sell",
-   "value": 0.0431
-  },
-  {
-   "base": "USD",
-   "quote": "TTD",
-   "type": "buy",
-   "value": 6.6941
-  },
-  {
-   "base": "USD",
-   "quote": "TTD",
-   "type": "sell",
-   "value": 6.7767
-  },
-  {
-   "base": "XCD",
-   "quote": "TTD",
-   "type": "buy",
-   "value": 2.492
-  },
-  {
-   "base": "XCD",
-   "quote": "TTD",
-   "type": "sell",
-   "value": 2.621
-  }
- ],
- "official_source": "https://www.central-bank.org.tt/exchange-rates-daily/",
+ "register_url": "https://allratestoday.com/register/?utm_source=github&utm_medium=moved_notice&utm_campaign=central-bank-exchange-rates",
+ "api_url": "https://allratestoday.com/api/v1/central-bank/cbtt/latest",
+ "example": "curl -H \"Authorization: Bearer YOUR_KEY\" https://allratestoday.com/api/v1/central-bank/cbtt/latest",
+ "history": "Full history back to 1914, one CSV per institution: https://huggingface.co/datasets/AllRatesToday/central-bank-exchange-rates (log in to Hugging Face and paste your free AllRatesToday key into the Get access form; approved within about 5 minutes).",
+ "docs": "https://allratestoday.com/docs/?utm_source=github&utm_medium=moved_notice&utm_campaign=central-bank-exchange-rates",
  "page": "https://allratestoday.com/central-bank-rates-api/cbtt/",
- "license": "CC BY-NC 4.0 — non-commercial use with attribution: AllRatesToday, https://allratestoday.com"
+ "why": "We need to know who relies on the data so we can support it, tell users about source changes and outages, and keep it free.",
+ "help": "support@allratestoday.com"
 }

@@ -1,25 +1,7 @@
-date,base,quote,type,value
-1942-01-31,GBP,CHF,monthly_average,17.235
-1942-01-31,USD,CHF,monthly_average,4.3
-1942-02-28,GBP,CHF,monthly_average,17.249
-1942-02-28,USD,CHF,monthly_average,4.3
-1942-03-31,GBP,CHF,monthly_average,17.227
-1942-03-31,USD,CHF,monthly_average,4.3
-1942-04-30,GBP,CHF,monthly_average,17.249
-1942-04-30,USD,CHF,monthly_average,4.3
-1942-05-31,GBP,CHF,monthly_average,17.25
-1942-05-31,USD,CHF,monthly_average,4.3
-1942-06-30,GBP,CHF,monthly_average,17.26
-1942-06-30,USD,CHF,monthly_average,4.3
-1942-07-31,GBP,CHF,monthly_average,17.277
-1942-07-31,USD,CHF,monthly_average,4.3
-1942-08-31,GBP,CHF,monthly_average,17.29
-1942-08-31,USD,CHF,monthly_average,4.3
-1942-09-30,GBP,CHF,monthly_average,17.305
-1942-09-30,USD,CHF,monthly_average,4.3
-1942-10-31,GBP,CHF,monthly_average,17.3
-1942-10-31,USD,CHF,monthly_average,4.3
-1942-11-30,GBP,CHF,monthly_average,17.313
-1942-11-30,USD,CHF,monthly_average,4.3
-1942-12-31,GBP,CHF,monthly_average,17.333
-1942-12-31,USD,CHF,monthly_average,4.3
+notice
+"This file no longer holds rates. The Swiss National Bank history moved behind a free AllRatesToday account on 2026-11-23."
+"1. Register for a free API key (one minute, no card): https://allratestoday.com/register/?utm_source=github&utm_medium=moved_notice&utm_campaign=central-bank-exchange-rates"
+"2. Today's table: https://allratestoday.com/api/v1/central-bank/snb/latest?format=csv&api_key=YOUR_KEY"
+"3. 1942 and other past dates: https://allratestoday.com/api/v1/central-bank/snb/history?from=1942-01-01&to=1942-12-31&format=csv&api_key=YOUR_KEY (paid plans)"
+"4. Full history as one CSV: https://huggingface.co/datasets/AllRatesToday/central-bank-exchange-rates (paste your free key into the Get access form)"
+"Docs: https://allratestoday.com/central-bank-rates-api/snb/ - Help: support@allratestoday.com"

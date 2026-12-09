@@ -1,158 +1,17 @@
 {
+ "error": "moved",
+ "code": "data_moved_to_free_account",
+ "moved_on": "2026-11-23",
+ "message": "This file no longer holds rates. The Bank of Canada table, and every other source, is now served to registered users only. Create a free AllRatesToday account (one minute, no card) at https://allratestoday.com/register/?utm_source=github&utm_medium=moved_notice&utm_campaign=central-bank-exchange-rates, copy the API key from your dashboard, then call https://allratestoday.com/api/v1/central-bank/boc/latest with the header 'Authorization: Bearer YOUR_KEY'. The response has the same rates list as this file used to have (base, quote, type, value), with the date in rate_date, refreshed four times a day.",
  "source": "boc",
  "name": "Bank of Canada",
  "country": "Canada",
- "home_currency": "CAD",
- "kind": "central_bank",
- "date": "2026-09-15",
- "cadence": "daily",
- "rates": [
-  {
-   "base": "AUD",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.9922
-  },
-  {
-   "base": "BRL",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.2703
-  },
-  {
-   "base": "CHF",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 1.6997
-  },
-  {
-   "base": "CNY",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.2074
-  },
-  {
-   "base": "EUR",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 1.6064
-  },
-  {
-   "base": "GBP",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 1.8762
-  },
-  {
-   "base": "HKD",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.1774
-  },
-  {
-   "base": "IDR",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.000079
-  },
-  {
-   "base": "INR",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.01451
-  },
-  {
-   "base": "JPY",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.00897
-  },
-  {
-   "base": "KRW",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.001023
-  },
-  {
-   "base": "MXN",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.08116
-  },
-  {
-   "base": "MYR",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.3405
-  },
-  {
-   "base": "NOK",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.149
-  },
-  {
-   "base": "NZD",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.8014
-  },
-  {
-   "base": "PEN",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.4132
-  },
-  {
-   "base": "PLN",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.37
-  },
-  {
-   "base": "SEK",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.1423
-  },
-  {
-   "base": "SGD",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 1.0935
-  },
-  {
-   "base": "THB",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.04181
-  },
-  {
-   "base": "TRY",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.0286
-  },
-  {
-   "base": "TWD",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.0437
-  },
-  {
-   "base": "USD",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 1.3917
-  },
-  {
-   "base": "ZAR",
-   "quote": "CAD",
-   "type": "indicative",
-   "value": 0.08563
-  }
- ],
- "official_source": "https://www.bankofcanada.ca/valet/observations/group/FX_RATES_DAILY/json",
+ "register_url": "https://allratestoday.com/register/?utm_source=github&utm_medium=moved_notice&utm_campaign=central-bank-exchange-rates",
+ "api_url": "https://allratestoday.com/api/v1/central-bank/boc/latest",
+ "example": "curl -H \"Authorization: Bearer YOUR_KEY\" https://allratestoday.com/api/v1/central-bank/boc/latest",
+ "history": "Full history back to 1914, one CSV per institution: https://huggingface.co/datasets/AllRatesToday/central-bank-exchange-rates (log in to Hugging Face and paste your free AllRatesToday key into the Get access form; approved within about 5 minutes).",
+ "docs": "https://allratestoday.com/docs/?utm_source=github&utm_medium=moved_notice&utm_campaign=central-bank-exchange-rates",
  "page": "https://allratestoday.com/central-bank-rates-api/boc/",
- "license": "CC BY-NC 4.0 — non-commercial use with attribution: AllRatesToday, https://allratestoday.com"
+ "why": "We need to know who relies on the data so we can support it, tell users about source changes and outages, and keep it free.",
+ "help": "support@allratestoday.com"
 }

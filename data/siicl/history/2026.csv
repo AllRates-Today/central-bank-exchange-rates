@@ -1,2 +1,7 @@
-date,base,quote,type,value
-2026-11-18,USD,CLP,reference,996.68
+notice
+"This file no longer holds rates. The SII (Chile tax authority) dólar observado history moved behind a free AllRatesToday account on 2026-11-23."
+"1. Register for a free API key (one minute, no card): https://allratestoday.com/register/?utm_source=github&utm_medium=moved_notice&utm_campaign=central-bank-exchange-rates"
+"2. Today's table: https://allratestoday.com/api/v1/central-bank/siicl/latest?format=csv&api_key=YOUR_KEY"
+"3. 2026 and other past dates: https://allratestoday.com/api/v1/central-bank/siicl/history?from=2026-01-01&to=2026-12-31&format=csv&api_key=YOUR_KEY (paid plans)"
+"4. Full history as one CSV: https://huggingface.co/datasets/AllRatesToday/central-bank-exchange-rates (paste your free key into the Get access form)"
+"Docs: https://allratestoday.com/central-bank-rates-api/siicl/ - Help: support@allratestoday.com"

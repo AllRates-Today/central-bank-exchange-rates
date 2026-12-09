@@ -1,116 +1,17 @@
 {
+ "error": "moved",
+ "code": "data_moved_to_free_account",
+ "moved_on": "2026-11-23",
+ "message": "This file no longer holds rates. The Hong Kong Monetary Authority table, and every other source, is now served to registered users only. Create a free AllRatesToday account (one minute, no card) at https://allratestoday.com/register/?utm_source=github&utm_medium=moved_notice&utm_campaign=central-bank-exchange-rates, copy the API key from your dashboard, then call https://allratestoday.com/api/v1/central-bank/hkma/latest with the header 'Authorization: Bearer YOUR_KEY'. The response has the same rates list as this file used to have (base, quote, type, value), with the date in rate_date, refreshed four times a day.",
  "source": "hkma",
  "name": "Hong Kong Monetary Authority",
  "country": "Hong Kong",
- "home_currency": "HKD",
- "kind": "central_bank",
- "date": "2026-10-31",
- "cadence": "monthly",
- "rates": [
-  {
-   "base": "AUD",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 5.516
-  },
-  {
-   "base": "CAD",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 5.613
-  },
-  {
-   "base": "CHF",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 9.5095
-  },
-  {
-   "base": "CNY",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 1.1793
-  },
-  {
-   "base": "EUR",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 8.7545
-  },
-  {
-   "base": "GBP",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 10.501
-  },
-  {
-   "base": "IDR",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 0.00043285
-  },
-  {
-   "base": "INR",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 0.0825
-  },
-  {
-   "base": "JPY",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 0.049745
-  },
-  {
-   "base": "KRW",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 0.005881
-  },
-  {
-   "base": "MYR",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 1.93365
-  },
-  {
-   "base": "PHP",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 0.1285
-  },
-  {
-   "base": "SGD",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 6.138
-  },
-  {
-   "base": "THB",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 0.23255
-  },
-  {
-   "base": "TWD",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 0.251
-  },
-  {
-   "base": "USD",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 7.8455
-  },
-  {
-   "base": "ZAR",
-   "quote": "HKD",
-   "type": "reference",
-   "value": 0.4695
-  }
- ],
- "official_source": "https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/er-eeri-daily",
+ "register_url": "https://allratestoday.com/register/?utm_source=github&utm_medium=moved_notice&utm_campaign=central-bank-exchange-rates",
+ "api_url": "https://allratestoday.com/api/v1/central-bank/hkma/latest",
+ "example": "curl -H \"Authorization: Bearer YOUR_KEY\" https://allratestoday.com/api/v1/central-bank/hkma/latest",
+ "history": "Full history back to 1914, one CSV per institution: https://huggingface.co/datasets/AllRatesToday/central-bank-exchange-rates (log in to Hugging Face and paste your free AllRatesToday key into the Get access form; approved within about 5 minutes).",
+ "docs": "https://allratestoday.com/docs/?utm_source=github&utm_medium=moved_notice&utm_campaign=central-bank-exchange-rates",
  "page": "https://allratestoday.com/central-bank-rates-api/hkma/",
- "license": "CC BY-NC 4.0 — non-commercial use with attribution: AllRatesToday, https://allratestoday.com"
+ "why": "We need to know who relies on the data so we can support it, tell users about source changes and outages, and keep it free.",
+ "help": "support@allratestoday.com"
 }
