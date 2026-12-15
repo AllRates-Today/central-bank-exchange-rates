@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T07:49:54.074Z",
+ "generated": "2026-12-15T05:01:59.934Z",
  "since": "2026-09-19T19:52:29.046Z",
  "vantage": "GitHub Actions hosted runner (ubuntu-latest, US East)",
  "method": "3 sequential GETs per provider per run, cache-busting query string, 15s timeout; median reported. Freshness = publication date in the response vs the run date (UTC). Uptime = share of hourly runs with an HTTP 2xx and a parseable body.",
@@ -13,24 +13,24 @@
    "ok": true,
    "status": 200,
    "ms": [
-    304,
-    41,
-    20
+    291,
+    30,
+    43
    ],
-   "median_ms": 41,
-   "min_ms": 20,
-   "date": "2026-12-11",
-   "age_days": 3,
+   "median_ms": 43,
+   "min_ms": 30,
+   "date": "2026-12-14",
+   "age_days": 1,
    "currencies": 29,
    "error": null,
    "last_7d": {
-    "runs": 13,
+    "runs": 12,
     "uptime_pct": 100,
-    "median_ms": 54,
+    "median_ms": 52,
     "p90_ms": 76
    },
    "last_30d": {
-    "runs": 76,
+    "runs": 73,
     "uptime_pct": 100,
     "median_ms": 51,
     "p90_ms": 97
@@ -45,27 +45,27 @@
    "ok": true,
    "status": 200,
    "ms": [
-    338,
-    484,
-    257
+    1577,
+    5889,
+    181
    ],
-   "median_ms": 338,
-   "min_ms": 257,
-   "date": "2026-12-11",
-   "age_days": 3,
+   "median_ms": 1577,
+   "min_ms": 181,
+   "date": "2026-12-14",
+   "age_days": 1,
    "currencies": 29,
    "error": null,
    "last_7d": {
-    "runs": 13,
+    "runs": 12,
     "uptime_pct": 100,
-    "median_ms": 274,
+    "median_ms": 317,
     "p90_ms": 396
    },
    "last_30d": {
-    "runs": 76,
+    "runs": 73,
     "uptime_pct": 100,
     "median_ms": 320,
-    "p90_ms": 405
+    "p90_ms": 406
    }
   },
   {
@@ -77,27 +77,27 @@
    "ok": true,
    "status": 200,
    "ms": [
-    289,
-    84,
-    85
+    398,
+    122,
+    123
    ],
-   "median_ms": 85,
-   "min_ms": 84,
-   "date": "2026-12-14",
+   "median_ms": 123,
+   "min_ms": 122,
+   "date": "2026-12-15",
    "age_days": 0,
    "currencies": 166,
    "error": null,
    "last_7d": {
-    "runs": 13,
+    "runs": 12,
     "uptime_pct": 100,
     "median_ms": 99,
     "p90_ms": 139
    },
    "last_30d": {
-    "runs": 76,
+    "runs": 73,
     "uptime_pct": 100,
     "median_ms": 102,
-    "p90_ms": 149
+    "p90_ms": 148
    }
   },
   {
@@ -109,26 +109,26 @@
    "ok": true,
    "status": 200,
    "ms": [
-    24,
-    5,
-    4
+    65,
+    13,
+    10
    ],
-   "median_ms": 5,
-   "min_ms": 4,
-   "date": "2026-12-13",
+   "median_ms": 13,
+   "min_ms": 10,
+   "date": "2026-12-14",
    "age_days": 1,
    "currencies": 339,
    "error": null,
    "last_7d": {
-    "runs": 13,
+    "runs": 12,
     "uptime_pct": 100,
     "median_ms": 12,
     "p90_ms": 19
    },
    "last_30d": {
-    "runs": 76,
+    "runs": 73,
     "uptime_pct": 100,
-    "median_ms": 15,
+    "median_ms": 14,
     "p90_ms": 24
    }
   },
@@ -141,24 +141,24 @@
    "ok": true,
    "status": 200,
    "ms": [
-    267,
-    254,
-    105
+    202,
+    171,
+    64
    ],
-   "median_ms": 254,
-   "min_ms": 105,
+   "median_ms": 171,
+   "min_ms": 64,
    "date": "2026-12-14",
-   "age_days": 0,
+   "age_days": 1,
    "currencies": 146,
    "error": null,
    "last_7d": {
-    "runs": 13,
+    "runs": 12,
     "uptime_pct": 100,
-    "median_ms": 252,
-    "p90_ms": 434
+    "median_ms": 244,
+    "p90_ms": 351
    },
    "last_30d": {
-    "runs": 76,
+    "runs": 73,
     "uptime_pct": 100,
     "median_ms": 278,
     "p90_ms": 412
@@ -173,24 +173,24 @@
    "ok": true,
    "status": 200,
    "ms": [
-    318,
-    265,
-    93
+    742,
+    508,
+    112
    ],
-   "median_ms": 265,
-   "min_ms": 93,
-   "date": "2026-12-11",
-   "age_days": 3,
+   "median_ms": 508,
+   "min_ms": 112,
+   "date": "2026-12-14",
+   "age_days": 1,
    "currencies": 29,
    "error": null,
    "last_7d": {
-    "runs": 13,
+    "runs": 12,
     "uptime_pct": 100,
-    "median_ms": 330,
-    "p90_ms": 505
+    "median_ms": 357,
+    "p90_ms": 508
    },
    "last_30d": {
-    "runs": 76,
+    "runs": 73,
     "uptime_pct": 100,
     "median_ms": 396,
     "p90_ms": 515
