@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T08:50:11.563Z",
+ "generated": "2026-12-21T18:54:21.530Z",
  "since": "2026-09-19T19:52:29.046Z",
  "vantage": "GitHub Actions hosted runner (ubuntu-latest, US East)",
  "method": "3 sequential GETs per provider per run, cache-busting query string, 15s timeout; median reported. Freshness = publication date in the response vs the run date (UTC). Uptime = share of hourly runs with an HTTP 2xx and a parseable body.",
@@ -13,26 +13,26 @@
    "ok": true,
    "status": 200,
    "ms": [
-    752,
-    47,
-    41
+    316,
+    51,
+    30
    ],
-   "median_ms": 47,
-   "min_ms": 41,
-   "date": "2026-12-18",
-   "age_days": 3,
+   "median_ms": 51,
+   "min_ms": 30,
+   "date": "2026-12-21",
+   "age_days": 0,
    "currencies": 29,
    "error": null,
    "last_7d": {
-    "runs": 25,
+    "runs": 26,
     "uptime_pct": 100,
     "median_ms": 53,
     "p90_ms": 87
    },
    "last_30d": {
-    "runs": 78,
+    "runs": 77,
     "uptime_pct": 100,
-    "median_ms": 49,
+    "median_ms": 51,
     "p90_ms": 75
    }
   },
@@ -45,24 +45,24 @@
    "ok": true,
    "status": 200,
    "ms": [
-    817,
-    413,
-    237
+    275,
+    229,
+    241
    ],
-   "median_ms": 413,
-   "min_ms": 237,
-   "date": "2026-12-18",
-   "age_days": 3,
+   "median_ms": 241,
+   "min_ms": 229,
+   "date": "2026-12-21",
+   "age_days": 0,
    "currencies": 29,
    "error": null,
    "last_7d": {
-    "runs": 25,
+    "runs": 26,
     "uptime_pct": 100,
     "median_ms": 333,
     "p90_ms": 971
    },
    "last_30d": {
-    "runs": 78,
+    "runs": 77,
     "uptime_pct": 100,
     "median_ms": 331,
     "p90_ms": 421
@@ -77,27 +77,27 @@
    "ok": true,
    "status": 200,
    "ms": [
-    435,
-    145,
-    145
+    477,
+    146,
+    147
    ],
-   "median_ms": 145,
-   "min_ms": 145,
+   "median_ms": 147,
+   "min_ms": 146,
    "date": "2026-12-21",
    "age_days": 0,
    "currencies": 166,
    "error": null,
    "last_7d": {
-    "runs": 25,
+    "runs": 26,
     "uptime_pct": 100,
-    "median_ms": 123,
-    "p90_ms": 145
+    "median_ms": 128,
+    "p90_ms": 147
    },
    "last_30d": {
-    "runs": 78,
+    "runs": 77,
     "uptime_pct": 100,
     "median_ms": 103,
-    "p90_ms": 146
+    "p90_ms": 147
    }
   },
   {
@@ -109,24 +109,24 @@
    "ok": true,
    "status": 200,
    "ms": [
-    37,
+    45,
     15,
-    14
+    18
    ],
-   "median_ms": 15,
-   "min_ms": 14,
-   "date": "2026-12-20",
-   "age_days": 1,
-   "currencies": 340,
+   "median_ms": 18,
+   "min_ms": 15,
+   "date": "2026-12-21",
+   "age_days": 0,
+   "currencies": 300,
    "error": null,
    "last_7d": {
-    "runs": 25,
+    "runs": 26,
     "uptime_pct": 100,
-    "median_ms": 14,
+    "median_ms": 15,
     "p90_ms": 22
    },
    "last_30d": {
-    "runs": 78,
+    "runs": 77,
     "uptime_pct": 100,
     "median_ms": 13,
     "p90_ms": 21
@@ -141,27 +141,27 @@
    "ok": true,
    "status": 200,
    "ms": [
-    516,
-    312,
-    175
+    400,
+    393,
+    153
    ],
-   "median_ms": 312,
-   "min_ms": 175,
+   "median_ms": 393,
+   "min_ms": 153,
    "date": "2026-12-21",
    "age_days": 0,
    "currencies": 146,
    "error": null,
    "last_7d": {
-    "runs": 25,
+    "runs": 26,
     "uptime_pct": 100,
-    "median_ms": 254,
+    "median_ms": 273,
     "p90_ms": 404
    },
    "last_30d": {
-    "runs": 78,
+    "runs": 77,
     "uptime_pct": 100,
     "median_ms": 269,
-    "p90_ms": 390
+    "p90_ms": 393
    }
   },
   {
@@ -173,27 +173,27 @@
    "ok": true,
    "status": 200,
    "ms": [
-    472,
-    471,
-    156
+    849,
+    649,
+    148
    ],
-   "median_ms": 471,
-   "min_ms": 156,
-   "date": "2026-12-18",
-   "age_days": 3,
+   "median_ms": 649,
+   "min_ms": 148,
+   "date": "2026-12-21",
+   "age_days": 0,
    "currencies": 29,
    "error": null,
    "last_7d": {
-    "runs": 25,
+    "runs": 26,
     "uptime_pct": 100,
-    "median_ms": 408,
-    "p90_ms": 512
+    "median_ms": 409,
+    "p90_ms": 584
    },
    "last_30d": {
-    "runs": 78,
+    "runs": 77,
     "uptime_pct": 100,
     "median_ms": 396,
-    "p90_ms": 512
+    "p90_ms": 519
    }
   }
  ]
