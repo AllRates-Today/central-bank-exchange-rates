@@ -126,10 +126,27 @@ Underlying figures are public publications of the institutions named in sources.
 SDK_PACKAGES = json.load(open(os.path.join(ROOT, "scripts", "sdk_packages.json")))
 
 
+# Repo is public but the npm package is not published yet: GitHub link only.
+# SDK_PACKAGES wins, so an entry here goes unused once the package is on npm.
+GITHUB_ONLY = {
+    "bcvcv": "banco-de-cabo-verde-exchange-rate",
+    "bis": "bis-exchange-rate",
+    "brb": "bank-of-burundi-exchange-rate",
+    "cblr": "central-bank-of-liberia-exchange-rate",
+    "cbsc": "central-bank-of-seychelles-exchange-rate",
+    "cbsi": "central-bank-of-solomon-islands-exchange-rate",
+    "cbsws": "central-bank-of-samoa-exchange-rate",
+    "eccb": "eastern-caribbean-central-bank-exchange-rate",
+    "nrbt": "national-reserve-bank-of-tonga-exchange-rate",
+    "rbv": "reserve-bank-of-vanuatu-exchange-rate",
+}
+
+
 def sdk_cell(code):
     pkg = SDK_PACKAGES.get(code)
     if not pkg:
-        return "—"
+        repo = GITHUB_ONLY.get(code)
+        return f"[GitHub](https://github.com/AllRates-Today/{repo})" if repo else "—"
     return f"[npm](https://www.npmjs.com/package/{pkg}) · [GitHub](https://github.com/AllRates-Today/{pkg})"
 
 
