@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T05:55:42.744Z",
+ "generated": "2026-12-25T13:40:46.912Z",
  "since": "2026-09-19T19:52:29.046Z",
  "vantage": "GitHub Actions hosted runner (ubuntu-latest, US East)",
  "method": "3 sequential GETs per provider per run, cache-busting query string, 15s timeout; median reported. Freshness = publication date in the response vs the run date (UTC). Uptime = share of hourly runs with an HTTP 2xx and a parseable body.",
@@ -13,12 +13,12 @@
    "ok": true,
    "status": 200,
    "ms": [
-    233,
-    46,
-    37
+    275,
+    57,
+    42
    ],
-   "median_ms": 46,
-   "min_ms": 37,
+   "median_ms": 57,
+   "min_ms": 42,
    "date": "2026-12-24",
    "age_days": 1,
    "currencies": 29,
@@ -26,13 +26,13 @@
    "last_7d": {
     "runs": 30,
     "uptime_pct": 100,
-    "median_ms": 51,
+    "median_ms": 53,
     "p90_ms": 76
    },
    "last_30d": {
     "runs": 80,
     "uptime_pct": 100,
-    "median_ms": 51,
+    "median_ms": 52,
     "p90_ms": 76
    }
   },
@@ -45,12 +45,12 @@
    "ok": true,
    "status": 200,
    "ms": [
-    304,
-    206,
-    190
+    210,
+    179,
+    166
    ],
-   "median_ms": 206,
-   "min_ms": 190,
+   "median_ms": 179,
+   "min_ms": 166,
    "date": "2026-12-24",
    "age_days": 1,
    "currencies": 29,
@@ -64,7 +64,7 @@
    "last_30d": {
     "runs": 80,
     "uptime_pct": 100,
-    "median_ms": 306,
+    "median_ms": 295,
     "p90_ms": 416
    }
   },
@@ -77,12 +77,12 @@
    "ok": true,
    "status": 200,
    "ms": [
-    490,
-    146,
-    148
+    338,
+    108,
+    109
    ],
-   "median_ms": 148,
-   "min_ms": 146,
+   "median_ms": 109,
+   "min_ms": 108,
    "date": "2026-12-25",
    "age_days": 0,
    "currencies": 166,
@@ -109,14 +109,14 @@
    "ok": true,
    "status": 200,
    "ms": [
-    45,
-    12,
-    13
+    191,
+    16,
+    15
    ],
-   "median_ms": 13,
-   "min_ms": 12,
-   "date": "2026-12-24",
-   "age_days": 1,
+   "median_ms": 16,
+   "min_ms": 15,
+   "date": "2026-12-25",
+   "age_days": 0,
    "currencies": 340,
    "error": null,
    "last_7d": {
@@ -141,12 +141,12 @@
    "ok": true,
    "status": 200,
    "ms": [
-    390,
-    413,
-    159
+    204,
+    194,
+    83
    ],
-   "median_ms": 390,
-   "min_ms": 159,
+   "median_ms": 194,
+   "min_ms": 83,
    "date": "2026-12-24",
    "age_days": 1,
    "currencies": 146,
@@ -173,12 +173,12 @@
    "ok": true,
    "status": 200,
    "ms": [
-    626,
-    493,
-    142
+    594,
+    343,
+    106
    ],
-   "median_ms": 493,
-   "min_ms": 142,
+   "median_ms": 343,
+   "min_ms": 106,
    "date": "2026-12-24",
    "age_days": 1,
    "currencies": 29,
