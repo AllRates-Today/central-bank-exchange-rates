@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T08:03:41.308Z",
+ "generated": "2026-12-28T18:58:34.802Z",
  "since": "2026-09-19T19:52:29.046Z",
  "vantage": "GitHub Actions hosted runner (ubuntu-latest, US East)",
  "method": "3 sequential GETs per provider per run, cache-busting query string, 15s timeout; median reported. Freshness = publication date in the response vs the run date (UTC). Uptime = share of hourly runs with an HTTP 2xx and a parseable body.",
@@ -13,26 +13,26 @@
    "ok": true,
    "status": 200,
    "ms": [
-    321,
-    35,
-    38
+    205,
+    43,
+    45
    ],
-   "median_ms": 38,
-   "min_ms": 35,
-   "date": "2026-12-24",
-   "age_days": 4,
+   "median_ms": 45,
+   "min_ms": 43,
+   "date": "2026-12-28",
+   "age_days": 0,
    "currencies": 29,
    "error": null,
    "last_7d": {
-    "runs": 25,
+    "runs": 24,
     "uptime_pct": 100,
     "median_ms": 50,
     "p90_ms": 83
    },
    "last_30d": {
-    "runs": 82,
+    "runs": 81,
     "uptime_pct": 100,
-    "median_ms": 49,
+    "median_ms": 48,
     "p90_ms": 76
    }
   },
@@ -45,26 +45,26 @@
    "ok": true,
    "status": 200,
    "ms": [
-    240,
-    225,
-    202
+    439,
+    172,
+    166
    ],
-   "median_ms": 225,
-   "min_ms": 202,
-   "date": "2026-12-24",
-   "age_days": 4,
+   "median_ms": 172,
+   "min_ms": 166,
+   "date": "2026-12-28",
+   "age_days": 0,
    "currencies": 29,
    "error": null,
    "last_7d": {
-    "runs": 25,
+    "runs": 24,
     "uptime_pct": 100,
-    "median_ms": 205,
-    "p90_ms": 402
+    "median_ms": 201,
+    "p90_ms": 285
    },
    "last_30d": {
-    "runs": 82,
+    "runs": 81,
     "uptime_pct": 100,
-    "median_ms": 268,
+    "median_ms": 262,
     "p90_ms": 415
    }
   },
@@ -77,24 +77,24 @@
    "ok": true,
    "status": 200,
    "ms": [
-    525,
-    172,
-    173
+    390,
+    120,
+    121
    ],
-   "median_ms": 173,
-   "min_ms": 172,
+   "median_ms": 121,
+   "min_ms": 120,
    "date": "2026-12-28",
    "age_days": 0,
    "currencies": 166,
    "error": null,
    "last_7d": {
-    "runs": 25,
+    "runs": 24,
     "uptime_pct": 100,
     "median_ms": 120,
     "p90_ms": 158
    },
    "last_30d": {
-    "runs": 82,
+    "runs": 81,
     "uptime_pct": 100,
     "median_ms": 111,
     "p90_ms": 148
@@ -109,24 +109,24 @@
    "ok": true,
    "status": 200,
    "ms": [
-    31,
-    12,
-    12
+    61,
+    18,
+    18
    ],
-   "median_ms": 12,
-   "min_ms": 12,
+   "median_ms": 18,
+   "min_ms": 18,
    "date": "2026-12-27",
    "age_days": 1,
    "currencies": 340,
    "error": null,
    "last_7d": {
-    "runs": 25,
+    "runs": 24,
     "uptime_pct": 100,
     "median_ms": 13,
     "p90_ms": 20
    },
    "last_30d": {
-    "runs": 82,
+    "runs": 81,
     "uptime_pct": 100,
     "median_ms": 13,
     "p90_ms": 21
@@ -141,26 +141,26 @@
    "ok": true,
    "status": 200,
    "ms": [
-    505,
-    300,
-    162
+    307,
+    278,
+    148
    ],
-   "median_ms": 300,
-   "min_ms": 162,
+   "median_ms": 278,
+   "min_ms": 148,
    "date": "2026-12-28",
    "age_days": 0,
    "currencies": 146,
    "error": null,
    "last_7d": {
-    "runs": 25,
+    "runs": 24,
     "uptime_pct": 100,
-    "median_ms": 295,
-    "p90_ms": 387
+    "median_ms": 291,
+    "p90_ms": 384
    },
    "last_30d": {
-    "runs": 82,
+    "runs": 81,
     "uptime_pct": 100,
-    "median_ms": 269,
+    "median_ms": 266,
     "p90_ms": 390
    }
   },
@@ -173,26 +173,26 @@
    "ok": true,
    "status": 200,
    "ms": [
-    475,
-    463,
-    157
+    698,
+    361,
+    121
    ],
-   "median_ms": 463,
-   "min_ms": 157,
-   "date": "2026-12-24",
-   "age_days": 4,
+   "median_ms": 361,
+   "min_ms": 121,
+   "date": "2026-12-28",
+   "age_days": 0,
    "currencies": 29,
    "error": null,
    "last_7d": {
-    "runs": 25,
+    "runs": 24,
     "uptime_pct": 100,
-    "median_ms": 456,
-    "p90_ms": 524
+    "median_ms": 429,
+    "p90_ms": 507
    },
    "last_30d": {
-    "runs": 82,
+    "runs": 81,
     "uptime_pct": 100,
-    "median_ms": 396,
+    "median_ms": 379,
     "p90_ms": 508
    }
   }
