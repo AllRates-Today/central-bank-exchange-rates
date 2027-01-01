@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T16:45:00.753Z",
+ "generated": "2027-01-01T22:42:52.528Z",
  "since": "2026-09-19T19:52:29.046Z",
  "vantage": "GitHub Actions hosted runner (ubuntu-latest, US East)",
  "method": "3 sequential GETs per provider per run, cache-busting query string, 15s timeout; median reported. Freshness = publication date in the response vs the run date (UTC). Uptime = share of hourly runs with an HTTP 2xx and a parseable body.",
@@ -13,12 +13,12 @@
    "ok": true,
    "status": 200,
    "ms": [
-    305,
-    55,
-    43
+    281,
+    65,
+    46
    ],
-   "median_ms": 55,
-   "min_ms": 43,
+   "median_ms": 65,
+   "min_ms": 46,
    "date": "2026-12-31",
    "age_days": 1,
    "currencies": 29,
@@ -30,7 +30,7 @@
     "p90_ms": 83
    },
    "last_30d": {
-    "runs": 86,
+    "runs": 87,
     "uptime_pct": 100,
     "median_ms": 50,
     "p90_ms": 76
@@ -45,12 +45,12 @@
    "ok": true,
    "status": 200,
    "ms": [
-    291,
-    398,
-    400
+    284,
+    175,
+    176
    ],
-   "median_ms": 398,
-   "min_ms": 291,
+   "median_ms": 176,
+   "min_ms": 175,
    "date": "2026-12-31",
    "age_days": 1,
    "currencies": 29,
@@ -62,7 +62,7 @@
     "p90_ms": 240
    },
    "last_30d": {
-    "runs": 86,
+    "runs": 87,
     "uptime_pct": 100,
     "median_ms": 255,
     "p90_ms": 415
@@ -77,12 +77,12 @@
    "ok": true,
    "status": 200,
    "ms": [
-    434,
-    136,
-    137
+    450,
+    116,
+    118
    ],
-   "median_ms": 137,
-   "min_ms": 136,
+   "median_ms": 118,
+   "min_ms": 116,
    "date": "2027-01-01",
    "age_days": 0,
    "currencies": 166,
@@ -90,11 +90,11 @@
    "last_7d": {
     "runs": 23,
     "uptime_pct": 100,
-    "median_ms": 117,
+    "median_ms": 118,
     "p90_ms": 173
    },
    "last_30d": {
-    "runs": 86,
+    "runs": 87,
     "uptime_pct": 100,
     "median_ms": 117,
     "p90_ms": 148
@@ -109,12 +109,12 @@
    "ok": true,
    "status": 200,
    "ms": [
-    48,
-    10,
-    10
+    106,
+    25,
+    25
    ],
-   "median_ms": 10,
-   "min_ms": 10,
+   "median_ms": 25,
+   "min_ms": 25,
    "date": "2026-12-31",
    "age_days": 1,
    "currencies": 340,
@@ -122,11 +122,11 @@
    "last_7d": {
     "runs": 23,
     "uptime_pct": 100,
-    "median_ms": 12,
-    "p90_ms": 18
+    "median_ms": 13,
+    "p90_ms": 20
    },
    "last_30d": {
-    "runs": 86,
+    "runs": 87,
     "uptime_pct": 100,
     "median_ms": 13,
     "p90_ms": 22
@@ -141,12 +141,12 @@
    "ok": true,
    "status": 200,
    "ms": [
-    379,
-    360,
-    143
+    244,
+    249,
+    96
    ],
-   "median_ms": 360,
-   "min_ms": 143,
+   "median_ms": 244,
+   "min_ms": 96,
    "date": "2027-01-01",
    "age_days": 0,
    "currencies": 146,
@@ -158,7 +158,7 @@
     "p90_ms": 360
    },
    "last_30d": {
-    "runs": 86,
+    "runs": 87,
     "uptime_pct": 100,
     "median_ms": 273,
     "p90_ms": 390
@@ -173,12 +173,12 @@
    "ok": true,
    "status": 200,
    "ms": [
-    664,
-    456,
-    134
+    625,
+    412,
+    125
    ],
-   "median_ms": 456,
-   "min_ms": 134,
+   "median_ms": 412,
+   "min_ms": 125,
    "date": "2026-12-31",
    "age_days": 1,
    "currencies": 29,
@@ -186,11 +186,11 @@
    "last_7d": {
     "runs": 23,
     "uptime_pct": 100,
-    "median_ms": 382,
+    "median_ms": 412,
     "p90_ms": 528
    },
    "last_30d": {
-    "runs": 86,
+    "runs": 87,
     "uptime_pct": 100,
     "median_ms": 382,
     "p90_ms": 512
